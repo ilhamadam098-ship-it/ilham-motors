@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ILHAM MOTORS | PVTM UNGGUL</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">ILHAM<span> MOTORS</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#pembelajaran">Pembelajaran</a></li>
+                <li><a href="#cari">Cari Komponen</a></li>
+                <li><a href="latihan.html" target="_blank" class="nav-btn">Latihan Soal</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="pvt-badge">PVTM UNGGUL</div>
+            <h1>Sistem Kemudi Kendaraan</h1>
+            <p>Eksplorasi Mendalam Mekanisme Manual & Power Steering</p>
+        </div>
+    </header>
+
+    <section id="pembelajaran" class="section">
+        <div class="container">
+            <div class="tab-wrapper">
+                <button class="tab-trigger active" onclick="switchTab(event, 'materi-utama')">
+                    <i class="fas fa-book"></i> Materi Utama
+                </button>
+                <button class="tab-trigger" onclick="switchTab(event, 'video-pembelajaran')">
+                    <i class="fab fa-youtube"></i> Video Pembelajaran
+                </button>
+            </div>
+
+            <div id="materi-utama" class="tab-panel active">
+                <div class="article-card">
+                    <img src="https://images.unsplash.com/photo-1541899481282-d53bffe3c15d?q=80&w=1000" class="featured-img" alt="Materi Kemudi">
+                    <div class="article-body">
+                        <h2>Fungsi, Prinsip, dan Cara Kerja Sistem Kemudi</h2>
+                        
+                        <h3>1. Fungsi Sistem Kemudi</h3>
+                        <p>Mengatur arah kendaraan dengan membelokkan roda depan. Selain itu, menjaga kestabilan kendaraan saat melaju agar pengemudi merasa nyaman.</p>
+
+                        <h3>2. Prinsip Sistem Kemudi</h3>
+                        
+                        <p>Mengubah gerak putar roda kemudi menjadi gerak ayun/geser pada roda depan. Syarat: ringan, presisi, dan roda depan kembali lurus otomatis.</p>
+                        
+                        <div class="img-box">
+                            <img src="https://images.unsplash.com/photo-1592198084033-aade902d1aae?q=80&w=600" alt="Roda Kemudi" class="inner-img">
+                            <p class="caption"><strong>Roda Kemudi (Steering Wheel):</strong> Titik awal kendali pengemudi.</p>
+                        </div>
+
+                        <h3>3. Bentuk Sistem Kemudi</h3>
+                        <ul>
+                            <li><b>Manual:</b> Mengandalkan tenaga fisik sepenuhnya untuk memutar steering gear.</li>
+                            <li><b>Power Steering:</b> Menggunakan bantuan tenaga hidrolik (HPS) atau motor listrik (EPS).</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div id="video-pembelajaran" class="tab-panel">
+                <div class="video-grid">
+                    <div class="v-card">
+                        <img src="https://img.youtube.com/vi/Z1gLIfl3bHQ/mqdefault.jpg" alt="Video 1">
+                        <div class="v-info">
+                            <h4>Memahami Power Steering</h4>
+                            <a href="https://youtu.be/Z1gLIfl3bHQ" target="_blank"><i class="fab fa-youtube"></i> Tonton</a>
+                        </div>
+                    </div>
+                    <div class="v-card">
+                        <img src="https://img.youtube.com/vi/XNjq_kvYna0/mqdefault.jpg" alt="Video 2">
+                        <div class="v-info">
+                            <h4>Jenis HPS & EPS</h4>
+                            <a href="https://youtu.be/XNjq_kvYna0" target="_blank"><i class="fab fa-youtube"></i> Tonton</a>
+                        </div>
+                    </div>
+                    <div class="v-card">
+                        <img src="https://img.youtube.com/vi/ZALyzDzccrs/mqdefault.jpg" alt="Video 3">
+                        <div class="v-info">
+                            <h4>Prinsip Kerja Kemudi</h4>
+                            <a href="https://youtu.be/ZALyzDzccrs" target="_blank"><i class="fab fa-youtube"></i> Tonton</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="cari" class="section dark-theme">
+        <div class="container">
+            <h2 class="section-title">Pusat Informasi Komponen</h2>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Cari: Rack Pinion, Tie Rod, EPS, dll...">
+            </div>
+            <div id="resultArea" class="result-display">
+                </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
